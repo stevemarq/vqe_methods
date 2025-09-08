@@ -9,5 +9,5 @@ Since no additional data files were needed due to Qiskit's built in libraires, s
 Versions:
 - qiskit 1.24.0
 - qiskit_nature 0.72.0
-- qiskit_aer 0.17/0
+- qiskit_aer 0.17.0
 - qiskit_algorithms 0.3.1
